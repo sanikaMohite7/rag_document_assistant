@@ -1,5 +1,8 @@
 🤖 DocuMind AI — Enterprise Document Knowledge Assistant
 
+### 🌐 Live Demo: https://ragdocumentassistant-dpxzhtpzu5zp3zcuxs4qvr.streamlit.app/
+
+
 DocuMind AI is a production-ready Retrieval-Augmented Generation (RAG) web application built with Python, LangChain, Google Gemini, FAISS, and Streamlit. It allows businesses to upload internal policies, SOPs, product catalogs, and spreadsheets—turning static files into a conversational AI assistant with verified source citations.
 
 ✨ Key Features
